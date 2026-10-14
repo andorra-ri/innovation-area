@@ -432,7 +432,7 @@ export module COMPANIES {
       },
       "sector": "ESPORTS",
       "info": " Generador de data per optimitzar rendiment en l'esport",
-      "startActivity": "1987",
+      "startActivity": "2023",
       "contact": {
         "url": ""
       },
