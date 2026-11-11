@@ -1098,8 +1098,8 @@ export module COMPANIES {
         "zipCode": COMPANIES_MODULE.LOCATION.ESCALDES_EMGORDANY,
         "address": "C/ dels Paraires, 14",
         "coordinates": {
-          "latitude": 42.5208585,
-          "longitude": 1.5659608,
+          "latitude": 42.510187,
+          "longitude": 1.535131,
         }
       },
       "sector": "EDUCACIÓ",
