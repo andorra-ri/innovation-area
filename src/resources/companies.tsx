@@ -1092,5 +1092,47 @@ export module COMPANIES {
       "programs": false,
       "logo": "",
     },
+    {
+      "name": "Preptiviti",
+      "address": {
+        "zipCode": COMPANIES_MODULE.LOCATION.ESCALDES_EMGORDANY,
+        "address": "C/ dels Paraires, 14",
+        "coordinates": {
+          "latitude": 42.5208585,
+          "longitude": 1.5659608,
+        }
+      },
+      "sector": "EDUCACIÓ",
+      "info": "",
+      "startActivity": "",
+      "contact": {
+        "url": "https://preptiviti.com"
+      },
+      "investment": "",
+      "type": COMPANIES_MODULE.TYPE.START_UP,
+      "programs": false,
+      "logo": "",
+    },
+    {
+      "name": "PICKEM",
+      "address": {
+        "zipCode": "",
+        "address": "",
+        "coordinates": {
+          "latitude": 42.5064594,
+          "longitude": 1.5220628,
+        }
+      },
+      "sector": "Gaming/Audiovisual/E-Sports",
+      "info": "",
+      "startActivity": "",
+      "contact": {
+        "url": "https://pickem.social/"
+      },
+      "investment": "",
+      "type": "",
+      "programs": false,
+      "logo": "",
+    },
   ]
 }
