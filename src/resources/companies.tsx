@@ -92,8 +92,8 @@ export module COMPANIES {
         "zipCode": COMPANIES_MODULE.LOCATION.ANDORRA_LA_VELLA,
         "address": "Av. Meritxell, 80, AD500, Andorra La Vella",
         "coordinates": {
-          "latitude": "42.508571",
-          "longitude": " 1.529466"
+          "latitude": 42.508571,
+          "longitude": 1.529466
         }
       },
       "sector": "FINTECH",
